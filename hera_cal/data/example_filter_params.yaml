@@ -1,0 +1,7 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+filter_centers:
+  (0, 1): 0.1234
+  (0, 2): 0.173
+filter_half_widths:
+  (0, 1): 0.05
+  (0, 2): 0.08
